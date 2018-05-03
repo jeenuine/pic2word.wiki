@@ -1,29 +1,25 @@
 ## 교육 진행
-1. git-hub 사용해보기 
-    * id 만들기
-    * 위키에 글 작성하기
-    * 코드 완료되면 올려보기
-1. Mosquitto 설치하기
-    * 가장 가볍고 빨리 쓸 수 있는 틀이다.
-    * www.mosquitto.org/download 에서 자기 OS에 맞게 다운 받아서 설치
-    * Win32OpenSSL_Light-1_0_2o.exe
-    * pthreadVC2.dll
-    * mosquitto-1.4.15a-install-win32.exe
-    * 환경변수 설정: PATH 변수에 경로 추가 - C:\Program Files (x86)\mosquitto 
-    * 최신버전 문제가 있을 땐  낮은버전 설치 - https://mosquitto.org/files/binary/win32/mosquitto-1.3.5-install-win32.exe 
-1. Mosquitto 사용해보기 
-    * cmd에서 ipconfig로 ip주소 확인
-    * mosquitto_pub 명령어로 잘 설치되었는지 확인
-    * services.msc로 들어가서 Mosquitto Broker찾아서 더블클릭후에 시작 눌러줌
-    * mosquitto_sub -h 192.168.123.175(자신의 ip주소) -t test(원하는대로)
-    * 다시 cmd창 켜서! mosquitto_pub -h 192.168.123.175 -t test -m "Hi"이렇게 치면 sub쪽에 전송된 것을 확인할 수 있다
+1. 앱 설명 및 아키텍쳐 설명
+2. Re-training에 사용할 free image set
+   * <https://www.stockfreeimages.com/6833470/Cup-and-cup-mat.html>
+3. Inferring 속도 개선 방안
+   * python 기반의 웹 서버 프로그램 작성
+   * 클라우드 서버 메모리에 Inferring 프로그램을 상주시켜놓는 방법(?)
+4. 이미지 훈련 요청시, 잘못된 사진을 전송할 경우 학습이 왜곡되는 현상을 막을 방안
+5. 사용자의 수준을 고려하여 언어 변경
+   * 아이들은 save, retry와 같은 버튼의 의미를 이해하기가 어렵다.
 
 ## 과제 및 다음 할 일
-1. 프로젝트 방향성
-1. eyetracker 리눅스에서 돌려 검토해보기
-1. 졸업작품에서 보여줄 시나리오 구체화하기
-    * 메신저 앱화면 그리기
-    * 키보드 화면 확정하기
-    * 디바이스의 모습 그리기
-    * 졸업 작품 및 시연에 사용할 트랙커를 어떤 것을 사용할 지 결정
-1. 사용한 오픈소스 같이 카톡으로 공유하기
+1. 목표 사용자(Target) 설정
+1. Image recognition 결과에 한글 추가
+1. Card book 카테고리 대표 이미지 단순화
+1. Card book 학습 방법 변경
+   - Activity depth 조절 및 UI 변경
+   - 한글도 함께 학습할 수 있도록 추가
+   - Time Stamp 추가
+1. Collection 기능 용도 및 이름 변경
+   - 현재 학습 진행상황을 검토할 수 있는 기능(Target : 보호자)
+   - 언어 변경(영어 - 한글)
+1. Inferring 속도 개선
+   - 두번째 방법 사용
+1. 꾸준한 Image training으로 인식 범위 넓히기
